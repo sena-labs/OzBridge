@@ -19,6 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249). OzBridge uses it only
   through `@vscode/vsce`, a development dependency, so it is not part of the
   packaged extension.
+- Updated `parse5` to 8.1.1 (GHSA-wp8c-jm64-5g84) and `semver` to 7.8.6
+  (GHSA-rfgr-cjwv-66j6). OzBridge uses both only through development
+  dependencies, so they are not part of the packaged extension.
 
 ## [2.0.0] — 2026-10-26
 
