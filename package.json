@@ -798,6 +798,7 @@
     "vitest": "^5.0.3"
   },
   "overrides": {
-    "js-yaml": "^4.3.2"
+    "js-yaml": "^4.3.2",
+    "minimatch": "^11.0.10"
   }
 }

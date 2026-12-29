@@ -14,6 +14,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and had to be re-run. The ownership check now polls npm for up to ~5 minutes
   before failing.
 
+### Security
+- Overrode `minimatch` to `^11.0.10` to patch two advisories
+  (GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249). It is a development dependency
+  of `@vscode/vsce` and is not part of the packaged extension.
+
 ## [2.0.0] — 2026-10-26
 
 ### Added
